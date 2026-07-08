@@ -1,0 +1,1 @@
+NomeDoHeroi = "Frederico o Glorioso"
